@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy New Year 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <header>
+        <h2 class="logo">✨ NEW YEAR 2027</h2>
+        <div class="live-clock" id="clock">00:00:00</div>
+    </header>
+
+    <main class="container">
+
+        <p class="welcome">A NEW BEGINNING AWAITS YOU</p>
+
+        <h1>Happy New Year <span>2027</span></h1>
+
+        <p class="subtitle">
+            New year, new dreams, new beginnings.
+            Let's make every moment count!
+        </p>
+
+        <div class="name-section">
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your name..."
+            >
+            <button onclick="generateWish()">Personalize ✨</button>
+        </div>
+
+        <h2 id="wish">
+            Welcome to an amazing New Year!
+        </h2>
+
+        <p class="count-title">COUNTDOWN TO 2027</p>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <h2 id="days">00</h2>
+                <p>DAYS</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="hours">00</h2>
+                <p>HOURS</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="minutes">00</h2>
+                <p>MINUTES</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="seconds">00</h2>
+                <p>SECONDS</p>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="celebrate-btn" onclick="celebrate()">
+                🎆 Celebrate Now
+            </button>
+
+            <button class="wish-btn" onclick="showSurprise()">
+                🎁 Surprise Me
+            </button>
+
+        </div>
+
+        <div id="surprise" class="surprise"></div>
+
+        <p class="footer">
+            Made with ❤️ to welcome 2027
+        </p>
+
+    </main>
+
+    <canvas id="fireworks"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

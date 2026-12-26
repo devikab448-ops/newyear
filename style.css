@@ -1,0 +1,274 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #080820,
+        #171044,
+        #321052,
+        #09091f
+    );
+    color: white;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    color: #ffd700;
+    letter-spacing: 2px;
+}
+
+.live-clock {
+    font-size: 20px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* Main Container */
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px 20px;
+}
+
+.welcome {
+    color: #ffd700;
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px #a855f7;
+}
+
+h1 span {
+    color: #ffd700;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #d5c9ee;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Name Input */
+
+.name-section {
+    margin: 25px 0;
+}
+
+input {
+    padding: 14px;
+    width: 230px;
+    border-radius: 30px;
+    border: 1px solid #a855f7;
+    outline: none;
+    background: #ffffff15;
+    color: white;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 20px #d946ef;
+}
+
+.name-section button {
+    background: #ffd700;
+    color: #171044;
+}
+
+/* Personalized Wish */
+
+#wish {
+    color: #ffd700;
+    font-size: 23px;
+    margin: 30px 0;
+    min-height: 30px;
+}
+
+/* Countdown */
+
+.count-title {
+    color: #e9d5ff;
+    letter-spacing: 5px;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 145px;
+    padding: 25px 10px;
+    background: #ffffff12;
+    border: 1px solid #a855f7;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 20px #9333ea40;
+    transition: 0.3s;
+}
+
+.time-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #d946ef;
+}
+
+.time-box h2 {
+    font-size: 45px;
+    color: #ffd700;
+}
+
+.time-box p {
+    margin-top: 10px;
+    color: #ddd;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+/* Buttons */
+
+.buttons {
+    margin-top: 35px;
+}
+
+.celebrate-btn {
+    background: linear-gradient(45deg, #f59e0b, #facc15);
+    color: #171044;
+    font-size: 16px;
+}
+
+.wish-btn {
+    background: linear-gradient(45deg, #9333ea, #d946ef);
+    color: white;
+    font-size: 16px;
+}
+
+/* Surprise */
+
+.surprise {
+    font-size: 22px;
+    color: #ffd700;
+    margin: 25px auto;
+    min-height: 35px;
+    line-height: 1.5;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 50px;
+    color: #b8a9d9;
+    font-size: 14px;
+}
+
+/* Fireworks Canvas */
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#ffd700 1px, transparent 1px);
+    background-size: 90px 90px, 140px 140px;
+    background-position: 0 0, 40px 50px;
+    animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; }
+    to { opacity: 0.9; }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .live-clock {
+        font-size: 15px;
+    }
+
+    .container {
+        margin: 30px auto;
+    }
+
+    .countdown {
+        gap: 12px;
+    }
+
+    .time-box {
+        width: 125px;
+        padding: 20px 5px;
+    }
+
+    .time-box h2 {
+        font-size: 35px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+}
